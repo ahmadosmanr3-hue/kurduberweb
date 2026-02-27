@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-kurdish: "Vazirmatn", ui-sans-serif, system-ui, sans-serif;
+  --color-kurduber-purple: #9333EA;
+  --color-kurduber-purple-glow: rgba(147, 51, 234, 0.5);
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: var(--font-sans);
+}
+
+.font-kurdish {
+  font-family: var(--font-kurdish);
+}
